@@ -49,6 +49,9 @@ public final class AIHelper {
     }
 
     public static List<Doctor> recommendDoctors(String symptoms, List<Doctor> doctors) {
+        if (doctors == null) {
+            return List.of();
+        }
         Specialization recommended = recommendSpecialization(symptoms);
         return doctors.stream()
                 .filter(Doctor::isAvailable)
@@ -70,6 +73,12 @@ public final class AIHelper {
         }
         if (date == null) {
             throw new IllegalArgumentException("Date cannot be null");
+        }
+        if (date.isBefore(LocalDate.now())) {
+            throw new IllegalArgumentException("Appointment date cannot be in the past");
+        }
+        if (appointments == null) {
+            appointments = List.of();
         }
         if (numberOfSlots < 1) {
             return List.of();
@@ -109,7 +118,9 @@ public final class AIHelper {
         LocalDateTime candidateEnd = candidate.plusMinutes(30);
         for (Appointment appointment : appointments) {
             if (!doctorId.equals(appointment.getDoctorId())
-                    || appointment.getStatus() == AppointmentStatus.CANCELLED) {
+                    || appointment.getStatus() == AppointmentStatus.CANCELLED
+                    || appointment.getStatus() == AppointmentStatus.COMPLETED
+                    || appointment.getStatus() == AppointmentStatus.NO_SHOW) {
                 continue;
             }
             LocalDateTime start = appointment.getAppointmentDateTime();

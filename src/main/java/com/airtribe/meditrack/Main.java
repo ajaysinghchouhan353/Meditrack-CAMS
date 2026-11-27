@@ -224,7 +224,7 @@ public class Main {
     }
 
     private static void handleDoctors() throws InvalidDataException {
-        System.out.println("\nDoctor Menu: 1) Register 2) List 3) Search by ID 4) Search by Specialty 5) Update 6) Delete");
+        System.out.println("\nDoctor Menu: 1) Register 2) List 3) Search by ID 4) Search by Specialty 5) Update 6) Delete 7) Set Availability");
         String choice = scanner.nextLine().trim();
 
         switch (choice) {
@@ -316,6 +316,17 @@ public class Main {
                     logger.info("Doctor deleted: " + deleteDoctorId);
                 } else {
                     logger.warn("Doctor not found for ID: " + deleteDoctorId);
+                }
+                break;
+            case "7":
+                System.out.print("Doctor ID: ");
+                String availabilityDoctorId = scanner.nextLine().trim();
+                System.out.print("Available (true/false): ");
+                boolean available = Boolean.parseBoolean(scanner.nextLine().trim());
+                if (doctorService.setDoctorAvailability(availabilityDoctorId, available)) {
+                    logger.info("Doctor availability updated: " + availabilityDoctorId);
+                } else {
+                    logger.warn("Doctor not found for ID: " + availabilityDoctorId);
                 }
                 break;
             default:
@@ -431,7 +442,7 @@ public class Main {
     }
 
     private static void handleAppointments() throws InvalidDataException, AppointmentNotFoundException {
-        System.out.println("\nAppointment Menu: 1) Book 2) List 3) Search 4) Cancel 5) Complete");
+        System.out.println("\nAppointment Menu: 1) Book 2) List 3) Search 4) Cancel 5) Complete 6) Confirm");
         String choice = scanner.nextLine().trim();
 
         switch (choice) {
@@ -476,6 +487,12 @@ public class Main {
                 String completeId = scanner.nextLine();
                 appointmentService.markAppointmentCompleted(completeId);
                 logger.info("Appointment marked completed: " + completeId);
+                break;
+            case "6":
+                System.out.print("Appointment ID to confirm: ");
+                String confirmId = scanner.nextLine();
+                appointmentService.confirmAppointment(confirmId);
+                logger.info("Appointment confirmed: " + confirmId);
                 break;
             default:
                 logger.warn("Invalid appointment menu option: " + choice);

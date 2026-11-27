@@ -63,10 +63,26 @@ public class AppointmentService {
             logger.error("Patient not found for appointment: id={}", patientId);
             throw new AppointmentNotFoundException("Patient not found with ID: " + patientId);
         }
+        if (!doctorService.getDoctorById(doctorId).get().isAvailable()) {
+            throw new InvalidDataException("Doctor is not available: " + doctorId);
+        }
 
         // Validate appointment timing
         Validator.validateOrThrow(DateUtil.isFutureDateTime(appointmentDateTime),
                 "Appointment must be in the future");
+        LocalDateTime proposedEnd = appointmentDateTime.plusMinutes(30);
+        boolean overlapsExisting = getAppointmentsByDoctor(doctorId).stream()
+                .filter(appointment -> appointment.getStatus() != AppointmentStatus.CANCELLED
+                        && appointment.getStatus() != AppointmentStatus.COMPLETED
+                        && appointment.getStatus() != AppointmentStatus.NO_SHOW)
+                .anyMatch(appointment -> {
+                    LocalDateTime existingStart = appointment.getAppointmentDateTime();
+                    LocalDateTime existingEnd = existingStart.plusMinutes(30);
+                    return appointmentDateTime.isBefore(existingEnd)
+                            && proposedEnd.isAfter(existingStart);
+                });
+        Validator.validateOrThrow(!overlapsExisting,
+                "Doctor already has an appointment overlapping the requested time");
 
         String appointmentId = IdGenerator.generateAppointmentId();
         Appointment appointment = new Appointment(appointmentId, doctorId, patientId,
@@ -174,6 +190,24 @@ public class AppointmentService {
         }
         logger.error("Appointment not found for completion: id={}", appointmentId);
         throw new AppointmentNotFoundException("Appointment not found with ID: " + appointmentId);
+    }
+
+    /**
+     * Confirm a pending appointment.
+     */
+    public boolean confirmAppointment(String appointmentId) throws AppointmentNotFoundException {
+        Optional<Appointment> optionalAppointment = appointmentStore.findById(appointmentId);
+        if (optionalAppointment.isEmpty()) {
+            throw new AppointmentNotFoundException("Appointment not found with ID: " + appointmentId);
+        }
+        Appointment appointment = optionalAppointment.get();
+        if (appointment.getStatus() == AppointmentStatus.CANCELLED
+                || appointment.getStatus() == AppointmentStatus.COMPLETED) {
+            throw new IllegalStateException("Cancelled or completed appointments cannot be confirmed");
+        }
+        appointment.setStatus(AppointmentStatus.CONFIRMED);
+        boolean updated = appointmentStore.update(appointmentId, appointment);
+        return updated;
     }
 
     /**

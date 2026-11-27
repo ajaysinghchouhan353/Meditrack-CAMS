@@ -3,6 +3,7 @@ package com.airtribe.meditrack.test;
 import com.airtribe.meditrack.constants.AppointmentStatus;
 import com.airtribe.meditrack.constants.Specialization;
 import com.airtribe.meditrack.entity.*;
+import com.airtribe.meditrack.exception.InvalidDataException;
 import com.airtribe.meditrack.service.AppointmentService;
 import com.airtribe.meditrack.service.DoctorService;
 import com.airtribe.meditrack.service.PatientService;
@@ -91,6 +92,7 @@ public class TestRunner {
         testIdGenerator();
         testSingletonInitialization();
         testAIRecommendations();
+        testAppointmentAndBillingEdgeCases();
     }
 
     private static void testDoctorRegistration() {
@@ -538,7 +540,8 @@ public class TestRunner {
             return recommendations.size() == 1
                     && recommendations.get(0).getId().equals("DOC-AI")
                     && slots.size() == 3
-                    && !slots.contains(occupied);
+                    && !slots.contains(occupied)
+                    && AIHelper.recommendDoctors("unrecognized symptoms", null).isEmpty();
         });
 
         test("AtomicInteger ID-generation counter", () -> {
@@ -549,6 +552,69 @@ public class TestRunner {
             boolean counted = IdGenerator.getIdGenerationRequestCount() == 3;
             IdGenerator.resetCounters();
             return counted;
+        });
+    }
+
+    private static void testAppointmentAndBillingEdgeCases() {
+        test("Appointment overlap and confirmation edge cases", () -> {
+            Optional<Appointment> existingAppointment = appointmentService.getAllAppointments().stream().findFirst();
+            if (existingAppointment.isEmpty()) {
+                return false;
+            }
+            Appointment first = existingAppointment.get();
+            Optional<Doctor> doctorResult = doctorService.getDoctorById(first.getDoctorId());
+            if (doctorResult.isEmpty()) {
+                return false;
+            }
+            Doctor doctor = doctorResult.get();
+            doctor.setAvailable(true);
+            doctorService.updateDoctor(doctor.getId(), doctor);
+
+            boolean confirmed = appointmentService.confirmAppointment(first.getId());
+
+            boolean overlapRejected = false;
+            try {
+                appointmentService.bookAppointment(
+                        first.getDoctorId(),
+                        first.getPatientId(),
+                        first.getAppointmentDateTime().plusMinutes(15),
+                        "Overlap");
+            } catch (InvalidDataException expected) {
+                overlapRejected = true;
+            }
+
+            doctorService.setDoctorAvailability(doctor.getId(), false);
+            boolean unavailableRejected = false;
+            try {
+                appointmentService.bookAppointment(
+                        first.getDoctorId(), first.getPatientId(),
+                        first.getAppointmentDateTime().plusDays(1), "Unavailable");
+            } catch (InvalidDataException expected) {
+                unavailableRejected = true;
+            }
+
+            return confirmed
+                    && overlapRejected
+                    && unavailableRejected
+                    && first.getStatus() == AppointmentStatus.CONFIRMED;
+        });
+
+        test("Bill rejects invalid and non-finite amounts", () -> {
+            boolean invalidFeeRejected = false;
+            try {
+                new Bill("BILL-EDGE", "APT-EDGE", "PAT-EDGE", "DOC-EDGE", -1.0);
+            } catch (IllegalArgumentException expected) {
+                invalidFeeRejected = true;
+            }
+
+            Bill bill = new Bill("BILL-EDGE-2", "APT-EDGE", "PAT-EDGE", "DOC-EDGE", 500.0);
+            boolean invalidLabRejected = false;
+            try {
+                bill.setLabCharges(Double.NaN);
+            } catch (IllegalArgumentException expected) {
+                invalidLabRejected = true;
+            }
+            return invalidFeeRejected && invalidLabRejected;
         });
     }
 

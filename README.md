@@ -400,11 +400,11 @@ reminderTimer.schedule(new TimerTask() { ... }, delay);
 mvn exec:java "-Dexec.mainClass=com.airtribe.meditrack.test.TestRunner"
 ```
 
-The manual harness currently contains 26 checks covering CRUD services, CSV round-trips, ID restoration, cloning, concurrent storage, singleton initialization, and bill snapshots. Sample output:
+The manual harness currently contains 30 checks covering CRUD services, CSV round-trips, ID restoration, cloning, concurrent storage, singleton initialization, AI recommendations, appointment overlap, and bill snapshots. Sample output:
 
 ```text
-Total Tests: 26
-Passed: 26
+Total Tests: 30
+Passed: 30
 Failed: 0
 Success Rate: 100%
 ```

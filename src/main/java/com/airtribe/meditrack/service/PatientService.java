@@ -42,6 +42,8 @@ public class PatientService {
         logger.debug("Registering patient: name={}, email={}, gender={}, bloodGroup={}", name, email, gender, bloodGroup);
         validatePatientData(name, email, phoneNumber, gender, bloodGroup);
         Validator.validateOrThrow(dateOfBirth != null, "Patient date of birth cannot be null");
+        Validator.validateOrThrow(!dateOfBirth.isAfter(LocalDate.now()),
+                "Patient date of birth cannot be in the future");
 
         String patientId = IdGenerator.generatePatientId();
         Patient patient = new Patient(patientId, name, email, phoneNumber, address,
@@ -87,6 +89,9 @@ public class PatientService {
      * @return list of matching patients
      */
     public List<Patient> searchPatient(int age) {
+        if (age < 0) {
+            return List.of();
+        }
         return searchPatientByAge(age);
     }
 
@@ -136,6 +141,9 @@ public class PatientService {
      * @return list of matching patients
      */
     public List<Patient> searchPatientByAge(int age) {
+        if (age < 0) {
+            return List.of();
+        }
         return patientStore.filter(patient -> patient.getDateOfBirth() != null
                 && Period.between(patient.getDateOfBirth(), LocalDate.now()).getYears() == age);
     }
@@ -152,6 +160,8 @@ public class PatientService {
                 patient.getGender(), patient.getBloodGroup());
         Validator.validateOrThrow(patient.getDateOfBirth() != null,
                 "Patient date of birth cannot be null");
+        Validator.validateOrThrow(!patient.getDateOfBirth().isAfter(LocalDate.now()),
+                "Patient date of birth cannot be in the future");
         Validator.validateOrThrow(patient.getId().equals(patientId),
                 "Updated patient ID must match the requested ID");
         return patientStore.update(patientId, patient);

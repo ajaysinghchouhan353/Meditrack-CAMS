@@ -130,3 +130,272 @@
 2026-11-28 00:11:25.366 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2009, name=CRUD Patient
 2026-11-28 00:11:25.366 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Attempting to delete patient: id=PAT2009
 2026-11-28 00:11:25.366 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient deleted successfully: id=PAT2009
+2026-11-28 00:15:17.782 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Test, email=test@hospital.com, specialty=General
+2026-11-28 00:15:17.813 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. Test
+2026-11-28 00:15:17.813 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Retrieve, email=retrieve@hospital.com, specialty=Cardiology
+2026-11-28 00:15:17.813 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1001, name=Dr. Retrieve
+2026-11-28 00:15:17.813 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cardio, email=cardio@hospital.com, specialty=Cardiology
+2026-11-28 00:15:17.813 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1002, name=Dr. Cardio
+2026-11-28 00:15:17.849 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Test Patient, email=patient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:15:17.855 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=Test Patient
+2026-11-28 00:15:17.855 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Retrieve Patient, email=retrieve@email.com, gender=Female, bloodGroup=B+
+2026-11-28 00:15:17.855 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2001, name=Retrieve Patient
+2026-11-28 00:15:17.855 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Blood Type Test, email=blood@email.com, gender=Male, bloodGroup=A+
+2026-11-28 00:15:17.855 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2002, name=Blood Type Test
+2026-11-28 00:15:17.865 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Appointment, email=apt@hospital.com, specialty=General
+2026-11-28 00:15:17.865 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1003, name=Dr. Appointment
+2026-11-28 00:15:17.865 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Apt Patient, email=aptpatient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:15:17.865 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2003, name=Apt Patient
+2026-11-28 00:15:17.865 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-11-30T10:00
+2026-11-28 00:15:17.881 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1003, patient=PAT2003
+2026-11-28 00:15:17.881 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. AptRetrieve, email=aptret@hospital.com, specialty=General
+2026-11-28 00:15:17.881 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1004, name=Dr. AptRetrieve
+2026-11-28 00:15:17.881 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=AptRetrieve Patient, email=aptretrieve@email.com, gender=Female, bloodGroup=AB+
+2026-11-28 00:15:17.881 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2004, name=AptRetrieve Patient
+2026-11-28 00:15:17.881 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1004, patientId=PAT2004, dateTime=2026-12-01T14:30
+2026-11-28 00:15:17.881 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3001, doctor=DOC1004, patient=PAT2004
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cancel, email=cancel@hospital.com, specialty=General
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1005, name=Dr. Cancel
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Cancel Patient, email=cancel@email.com, gender=Male, bloodGroup=A-
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2005, name=Cancel Patient
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1005, patientId=PAT2005, dateTime=2026-12-02T11:00
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3002, doctor=DOC1005, patient=PAT2005
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3002
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3002
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Complete, email=complete@hospital.com, specialty=General
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1006, name=Dr. Complete
+2026-11-28 00:15:17.897 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Complete Patient, email=completepatient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:15:17.913 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2006, name=Complete Patient
+2026-11-28 00:15:17.913 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1006, patientId=PAT2006, dateTime=2026-11-29T09:00
+2026-11-28 00:15:17.918 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3003, doctor=DOC1006, patient=PAT2006
+2026-11-28 00:15:17.922 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3003
+2026-11-28 00:15:17.924 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3003
+2026-11-28 00:15:17.929 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Notes, email=notes@hospital.com, specialty=General
+2026-11-28 00:15:17.930 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1007, name=Dr. Notes
+2026-11-28 00:15:17.930 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Notes Patient, email=notespatient@email.com, gender=Female, bloodGroup=A+
+2026-11-28 00:15:17.936 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2007, name=Notes Patient
+2026-11-28 00:15:17.942 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1007, patientId=PAT2007, dateTime=2026-11-30T15:00
+2026-11-28 00:15:17.943 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3004, doctor=DOC1007, patient=PAT2007
+2026-11-28 00:15:17.955 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Status, email=status@hospital.com, specialty=General
+2026-11-28 00:15:17.955 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1008, name=Dr. Status
+2026-11-28 00:15:17.957 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Status Patient, email=statuspatient@email.com, gender=Male, bloodGroup=B+
+2026-11-28 00:15:17.959 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2008, name=Status Patient
+2026-11-28 00:15:17.960 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-12-01T10:00
+2026-11-28 00:15:17.963 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3005, doctor=DOC1008, patient=PAT2008
+2026-11-28 00:15:17.970 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-12-02T11:00
+2026-11-28 00:15:17.972 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3006, doctor=DOC1008, patient=PAT2008
+2026-11-28 00:15:17.972 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3006
+2026-11-28 00:15:17.976 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3006
+2026-11-28 00:15:17.976 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3005
+2026-11-28 00:15:17.977 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3005
+2026-11-28 00:15:18.365 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=CRUD Doctor, email=crud-doctor@example.com, specialty=General
+2026-11-28 00:15:18.367 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1009, name=CRUD Doctor
+2026-11-28 00:15:18.368 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Attempting to delete doctor: id=DOC1009
+2026-11-28 00:15:18.374 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor deleted successfully: id=DOC1009
+2026-11-28 00:15:18.377 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=CRUD Patient, email=crud-patient@example.com, gender=Female, bloodGroup=A+
+2026-11-28 00:15:18.380 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2009, name=CRUD Patient
+2026-11-28 00:15:18.383 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Attempting to delete patient: id=PAT2009
+2026-11-28 00:15:18.383 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient deleted successfully: id=PAT2009
+2026-11-28 00:19:06.549 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Test, email=test@hospital.com, specialty=General
+2026-11-28 00:19:06.578 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. Test
+2026-11-28 00:19:06.578 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Retrieve, email=retrieve@hospital.com, specialty=Cardiology
+2026-11-28 00:19:06.578 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1001, name=Dr. Retrieve
+2026-11-28 00:19:06.578 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cardio, email=cardio@hospital.com, specialty=Cardiology
+2026-11-28 00:19:06.578 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1002, name=Dr. Cardio
+2026-11-28 00:19:06.609 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Test Patient, email=patient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:19:06.610 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=Test Patient
+2026-11-28 00:19:06.610 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Retrieve Patient, email=retrieve@email.com, gender=Female, bloodGroup=B+
+2026-11-28 00:19:06.610 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2001, name=Retrieve Patient
+2026-11-28 00:19:06.610 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Blood Type Test, email=blood@email.com, gender=Male, bloodGroup=A+
+2026-11-28 00:19:06.626 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2002, name=Blood Type Test
+2026-11-28 00:19:06.630 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Appointment, email=apt@hospital.com, specialty=General
+2026-11-28 00:19:06.634 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1003, name=Dr. Appointment
+2026-11-28 00:19:06.636 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Apt Patient, email=aptpatient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:19:06.638 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2003, name=Apt Patient
+2026-11-28 00:19:06.640 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-11-30T10:00
+2026-11-28 00:19:06.647 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1003, patient=PAT2003
+2026-11-28 00:19:06.647 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. AptRetrieve, email=aptret@hospital.com, specialty=General
+2026-11-28 00:19:06.647 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1004, name=Dr. AptRetrieve
+2026-11-28 00:19:06.647 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=AptRetrieve Patient, email=aptretrieve@email.com, gender=Female, bloodGroup=AB+
+2026-11-28 00:19:06.647 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2004, name=AptRetrieve Patient
+2026-11-28 00:19:06.660 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1004, patientId=PAT2004, dateTime=2026-12-01T14:30
+2026-11-28 00:19:06.663 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3001, doctor=DOC1004, patient=PAT2004
+2026-11-28 00:19:06.669 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cancel, email=cancel@hospital.com, specialty=General
+2026-11-28 00:19:06.671 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1005, name=Dr. Cancel
+2026-11-28 00:19:06.672 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Cancel Patient, email=cancel@email.com, gender=Male, bloodGroup=A-
+2026-11-28 00:19:06.674 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2005, name=Cancel Patient
+2026-11-28 00:19:06.680 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1005, patientId=PAT2005, dateTime=2026-12-02T11:00
+2026-11-28 00:19:06.680 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3002, doctor=DOC1005, patient=PAT2005
+2026-11-28 00:19:06.681 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3002
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3002
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Complete, email=complete@hospital.com, specialty=General
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1006, name=Dr. Complete
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Complete Patient, email=completepatient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2006, name=Complete Patient
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1006, patientId=PAT2006, dateTime=2026-11-29T09:00
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3003, doctor=DOC1006, patient=PAT2006
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3003
+2026-11-28 00:19:06.683 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3003
+2026-11-28 00:19:06.695 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Notes, email=notes@hospital.com, specialty=General
+2026-11-28 00:19:06.695 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1007, name=Dr. Notes
+2026-11-28 00:19:06.695 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Notes Patient, email=notespatient@email.com, gender=Female, bloodGroup=A+
+2026-11-28 00:19:06.695 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2007, name=Notes Patient
+2026-11-28 00:19:06.695 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1007, patientId=PAT2007, dateTime=2026-11-30T15:00
+2026-11-28 00:19:06.695 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3004, doctor=DOC1007, patient=PAT2007
+2026-11-28 00:19:06.702 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Status, email=status@hospital.com, specialty=General
+2026-11-28 00:19:06.702 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1008, name=Dr. Status
+2026-11-28 00:19:06.710 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Status Patient, email=statuspatient@email.com, gender=Male, bloodGroup=B+
+2026-11-28 00:19:06.712 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2008, name=Status Patient
+2026-11-28 00:19:06.713 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-12-01T10:00
+2026-11-28 00:19:06.714 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3005, doctor=DOC1008, patient=PAT2008
+2026-11-28 00:19:06.715 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-12-02T11:00
+2026-11-28 00:19:06.718 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3006, doctor=DOC1008, patient=PAT2008
+2026-11-28 00:19:06.720 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3006
+2026-11-28 00:19:06.720 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3006
+2026-11-28 00:19:06.720 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3005
+2026-11-28 00:19:06.720 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3005
+2026-11-28 00:19:07.055 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=CRUD Doctor, email=crud-doctor@example.com, specialty=General
+2026-11-28 00:19:07.063 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1009, name=CRUD Doctor
+2026-11-28 00:19:07.064 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Attempting to delete doctor: id=DOC1009
+2026-11-28 00:19:07.066 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor deleted successfully: id=DOC1009
+2026-11-28 00:19:07.067 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=CRUD Patient, email=crud-patient@example.com, gender=Female, bloodGroup=A+
+2026-11-28 00:19:07.067 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2009, name=CRUD Patient
+2026-11-28 00:19:07.069 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Attempting to delete patient: id=PAT2009
+2026-11-28 00:19:07.071 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient deleted successfully: id=PAT2009
+2026-11-28 00:19:07.178 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Edge Doctor, email=edge@example.com, specialty=General
+2026-11-28 00:19:59.773 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Test, email=test@hospital.com, specialty=General
+2026-11-28 00:19:59.810 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. Test
+2026-11-28 00:19:59.810 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Retrieve, email=retrieve@hospital.com, specialty=Cardiology
+2026-11-28 00:19:59.810 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1001, name=Dr. Retrieve
+2026-11-28 00:19:59.810 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cardio, email=cardio@hospital.com, specialty=Cardiology
+2026-11-28 00:19:59.810 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1002, name=Dr. Cardio
+2026-11-28 00:19:59.842 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Test Patient, email=patient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:19:59.846 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=Test Patient
+2026-11-28 00:19:59.853 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Retrieve Patient, email=retrieve@email.com, gender=Female, bloodGroup=B+
+2026-11-28 00:19:59.856 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2001, name=Retrieve Patient
+2026-11-28 00:19:59.859 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Blood Type Test, email=blood@email.com, gender=Male, bloodGroup=A+
+2026-11-28 00:19:59.859 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2002, name=Blood Type Test
+2026-11-28 00:19:59.859 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Appointment, email=apt@hospital.com, specialty=General
+2026-11-28 00:19:59.859 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1003, name=Dr. Appointment
+2026-11-28 00:19:59.859 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Apt Patient, email=aptpatient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:19:59.859 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2003, name=Apt Patient
+2026-11-28 00:19:59.859 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-11-30T10:00
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1003, patient=PAT2003
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. AptRetrieve, email=aptret@hospital.com, specialty=General
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1004, name=Dr. AptRetrieve
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=AptRetrieve Patient, email=aptretrieve@email.com, gender=Female, bloodGroup=AB+
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2004, name=AptRetrieve Patient
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1004, patientId=PAT2004, dateTime=2026-12-01T14:30
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3001, doctor=DOC1004, patient=PAT2004
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cancel, email=cancel@hospital.com, specialty=General
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1005, name=Dr. Cancel
+2026-11-28 00:19:59.908 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Cancel Patient, email=cancel@email.com, gender=Male, bloodGroup=A-
+2026-11-28 00:19:59.923 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2005, name=Cancel Patient
+2026-11-28 00:19:59.923 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1005, patientId=PAT2005, dateTime=2026-12-02T11:00
+2026-11-28 00:19:59.926 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3002, doctor=DOC1005, patient=PAT2005
+2026-11-28 00:19:59.926 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3002
+2026-11-28 00:19:59.926 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3002
+2026-11-28 00:19:59.926 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Complete, email=complete@hospital.com, specialty=General
+2026-11-28 00:19:59.926 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1006, name=Dr. Complete
+2026-11-28 00:19:59.926 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Complete Patient, email=completepatient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:19:59.944 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2006, name=Complete Patient
+2026-11-28 00:19:59.945 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1006, patientId=PAT2006, dateTime=2026-11-29T09:00
+2026-11-28 00:19:59.949 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3003, doctor=DOC1006, patient=PAT2006
+2026-11-28 00:19:59.950 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3003
+2026-11-28 00:19:59.952 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3003
+2026-11-28 00:19:59.955 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Notes, email=notes@hospital.com, specialty=General
+2026-11-28 00:19:59.960 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1007, name=Dr. Notes
+2026-11-28 00:19:59.961 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Notes Patient, email=notespatient@email.com, gender=Female, bloodGroup=A+
+2026-11-28 00:19:59.964 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2007, name=Notes Patient
+2026-11-28 00:19:59.966 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1007, patientId=PAT2007, dateTime=2026-11-30T15:00
+2026-11-28 00:19:59.967 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3004, doctor=DOC1007, patient=PAT2007
+2026-11-28 00:19:59.969 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Status, email=status@hospital.com, specialty=General
+2026-11-28 00:19:59.971 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1008, name=Dr. Status
+2026-11-28 00:19:59.973 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Status Patient, email=statuspatient@email.com, gender=Male, bloodGroup=B+
+2026-11-28 00:19:59.974 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2008, name=Status Patient
+2026-11-28 00:19:59.976 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-12-01T10:00
+2026-11-28 00:19:59.977 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3005, doctor=DOC1008, patient=PAT2008
+2026-11-28 00:19:59.977 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-12-02T11:00
+2026-11-28 00:19:59.979 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3006, doctor=DOC1008, patient=PAT2008
+2026-11-28 00:19:59.979 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3006
+2026-11-28 00:19:59.979 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3006
+2026-11-28 00:19:59.980 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3005
+2026-11-28 00:19:59.984 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3005
+2026-11-28 00:20:00.326 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=CRUD Doctor, email=crud-doctor@example.com, specialty=General
+2026-11-28 00:20:00.326 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1009, name=CRUD Doctor
+2026-11-28 00:20:00.326 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Attempting to delete doctor: id=DOC1009
+2026-11-28 00:20:00.326 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor deleted successfully: id=DOC1009
+2026-11-28 00:20:00.326 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=CRUD Patient, email=crud-patient@example.com, gender=Female, bloodGroup=A+
+2026-11-28 00:20:00.326 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2009, name=CRUD Patient
+2026-11-28 00:20:00.326 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Attempting to delete patient: id=PAT2009
+2026-11-28 00:20:00.326 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient deleted successfully: id=PAT2009
+2026-11-28 00:20:00.477 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-12-03T13:00
+2026-11-28 00:21:46.539 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Test, email=test@hospital.com, specialty=General
+2026-11-28 00:21:46.558 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. Test
+2026-11-28 00:21:46.574 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Retrieve, email=retrieve@hospital.com, specialty=Cardiology
+2026-11-28 00:21:46.577 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1001, name=Dr. Retrieve
+2026-11-28 00:21:46.579 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cardio, email=cardio@hospital.com, specialty=Cardiology
+2026-11-28 00:21:46.580 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1002, name=Dr. Cardio
+2026-11-28 00:21:46.593 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Test Patient, email=patient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:21:46.611 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=Test Patient
+2026-11-28 00:21:46.615 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Retrieve Patient, email=retrieve@email.com, gender=Female, bloodGroup=B+
+2026-11-28 00:21:46.616 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2001, name=Retrieve Patient
+2026-11-28 00:21:46.618 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Blood Type Test, email=blood@email.com, gender=Male, bloodGroup=A+
+2026-11-28 00:21:46.619 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2002, name=Blood Type Test
+2026-11-28 00:21:46.625 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Appointment, email=apt@hospital.com, specialty=General
+2026-11-28 00:21:46.625 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1003, name=Dr. Appointment
+2026-11-28 00:21:46.625 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Apt Patient, email=aptpatient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:21:46.625 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2003, name=Apt Patient
+2026-11-28 00:21:46.625 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-11-30T10:00
+2026-11-28 00:21:46.647 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1003, patient=PAT2003
+2026-11-28 00:21:46.650 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. AptRetrieve, email=aptret@hospital.com, specialty=General
+2026-11-28 00:21:46.652 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1004, name=Dr. AptRetrieve
+2026-11-28 00:21:46.653 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=AptRetrieve Patient, email=aptretrieve@email.com, gender=Female, bloodGroup=AB+
+2026-11-28 00:21:46.656 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2004, name=AptRetrieve Patient
+2026-11-28 00:21:46.659 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1004, patientId=PAT2004, dateTime=2026-12-01T14:30
+2026-11-28 00:21:46.659 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3001, doctor=DOC1004, patient=PAT2004
+2026-11-28 00:21:46.659 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cancel, email=cancel@hospital.com, specialty=General
+2026-11-28 00:21:46.659 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1005, name=Dr. Cancel
+2026-11-28 00:21:46.659 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Cancel Patient, email=cancel@email.com, gender=Male, bloodGroup=A-
+2026-11-28 00:21:46.659 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2005, name=Cancel Patient
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1005, patientId=PAT2005, dateTime=2026-12-02T11:00
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3002, doctor=DOC1005, patient=PAT2005
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3002
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3002
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Complete, email=complete@hospital.com, specialty=General
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1006, name=Dr. Complete
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Complete Patient, email=completepatient@email.com, gender=Male, bloodGroup=O+
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2006, name=Complete Patient
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1006, patientId=PAT2006, dateTime=2026-11-29T09:00
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3003, doctor=DOC1006, patient=PAT2006
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3003
+2026-11-28 00:21:46.675 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3003
+2026-11-28 00:21:46.690 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Notes, email=notes@hospital.com, specialty=General
+2026-11-28 00:21:46.691 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1007, name=Dr. Notes
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Notes Patient, email=notespatient@email.com, gender=Female, bloodGroup=A+
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2007, name=Notes Patient
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1007, patientId=PAT2007, dateTime=2026-11-30T15:00
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3004, doctor=DOC1007, patient=PAT2007
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Status, email=status@hospital.com, specialty=General
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1008, name=Dr. Status
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Status Patient, email=statuspatient@email.com, gender=Male, bloodGroup=B+
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2008, name=Status Patient
+2026-11-28 00:21:46.693 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-12-01T10:00
+2026-11-28 00:21:46.708 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3005, doctor=DOC1008, patient=PAT2008
+2026-11-28 00:21:46.708 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-12-02T11:00
+2026-11-28 00:21:46.708 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3006, doctor=DOC1008, patient=PAT2008
+2026-11-28 00:21:46.708 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3006
+2026-11-28 00:21:46.708 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3006
+2026-11-28 00:21:46.708 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3005
+2026-11-28 00:21:46.708 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3005
+2026-11-28 00:21:46.994 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=CRUD Doctor, email=crud-doctor@example.com, specialty=General
+2026-11-28 00:21:46.994 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1009, name=CRUD Doctor
+2026-11-28 00:21:47.010 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.DoctorService - Attempting to delete doctor: id=DOC1009
+2026-11-28 00:21:47.014 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.DoctorService - Doctor deleted successfully: id=DOC1009
+2026-11-28 00:21:47.014 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=CRUD Patient, email=crud-patient@example.com, gender=Female, bloodGroup=A+
+2026-11-28 00:21:47.015 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2009, name=CRUD Patient
+2026-11-28 00:21:47.017 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.meditrack.service.PatientService - Attempting to delete patient: id=PAT2009
+2026-11-28 00:21:47.019 [com.airtribe.meditrack.test.TestRunner.main()] INFO  c.a.meditrack.service.PatientService - Patient deleted successfully: id=PAT2009
+2026-11-28 00:21:47.141 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-11-30T10:15
+2026-11-28 00:21:47.141 [com.airtribe.meditrack.test.TestRunner.main()] WARN  c.airtribe.meditrack.util.Validator - Validation failed: Doctor already has an appointment overlapping the requested time
+2026-11-28 00:21:47.141 [com.airtribe.meditrack.test.TestRunner.main()] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-12-01T10:00

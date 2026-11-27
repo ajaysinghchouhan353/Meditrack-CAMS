@@ -165,7 +165,11 @@ public class BillService {
      * @return true if updated, false otherwise
      */
     public boolean addCharges(String billId, double labCharges, double medicineCharges)
-            throws AppointmentNotFoundException {
+            throws AppointmentNotFoundException, InvalidDataException {
+        Validator.validateOrThrow(Validator.isNonNegative(labCharges),
+                "Lab charges cannot be negative");
+        Validator.validateOrThrow(Validator.isNonNegative(medicineCharges),
+                "Medicine charges cannot be negative");
         Optional<Bill> optionalBill = billStore.findById(billId);
         if (optionalBill.isPresent()) {
             Bill bill = optionalBill.get();

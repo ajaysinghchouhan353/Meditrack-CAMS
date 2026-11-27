@@ -28,6 +28,7 @@ public class Bill implements Searchable, Payable, Serializable {
 
     public Bill(String id, String appointmentId, String patientId, String doctorId,
                 double consultationFee) {
+        requireNonNegativeAmount(consultationFee, "Consultation fee");
         this.id = id;
         this.appointmentId = appointmentId;
         this.patientId = patientId;
@@ -75,6 +76,7 @@ public class Bill implements Searchable, Payable, Serializable {
     }
 
     public void setConsultationFee(double consultationFee) {
+        requireNonNegativeAmount(consultationFee, "Consultation fee");
         this.consultationFee = consultationFee;
         calculateTotalAmount();
     }
@@ -84,6 +86,7 @@ public class Bill implements Searchable, Payable, Serializable {
     }
 
     public void setLabCharges(double labCharges) {
+        requireNonNegativeAmount(labCharges, "Lab charges");
         this.labCharges = labCharges;
         calculateTotalAmount();
     }
@@ -93,6 +96,7 @@ public class Bill implements Searchable, Payable, Serializable {
     }
 
     public void setMedicineCharges(double medicineCharges) {
+        requireNonNegativeAmount(medicineCharges, "Medicine charges");
         this.medicineCharges = medicineCharges;
         calculateTotalAmount();
     }
@@ -189,5 +193,11 @@ public class Bill implements Searchable, Payable, Serializable {
     @Override
     public int hashCode() {
         return Objects.hash(getClass(), id);
+    }
+
+    private static void requireNonNegativeAmount(double amount, String label) {
+        if (!Double.isFinite(amount) || amount < 0.0) {
+            throw new IllegalArgumentException(label + " must be a finite non-negative amount");
+        }
     }
 }
