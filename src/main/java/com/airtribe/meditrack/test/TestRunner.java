@@ -1,6 +1,7 @@
 package com.airtribe.meditrack.test;
 
 import com.airtribe.meditrack.constants.AppointmentStatus;
+import com.airtribe.meditrack.constants.Specialization;
 import com.airtribe.meditrack.entity.*;
 import com.airtribe.meditrack.service.AppointmentService;
 import com.airtribe.meditrack.service.DoctorService;
@@ -89,6 +90,7 @@ public class TestRunner {
         testBillSerializationKeepsStrategy();
         testIdGenerator();
         testSingletonInitialization();
+        testAIRecommendations();
     }
 
     private static void testDoctorRegistration() {
@@ -511,6 +513,43 @@ public class TestRunner {
         test("Eager and lazy singleton initialization", () ->
                 EagerAppConfig.getInstance() == EagerAppConfig.getInstance()
                         && AppConfig.getInstance() == AppConfig.getInstance());
+    }
+
+    private static void testAIRecommendations() {
+        test("Rule-based doctor and slot recommendations", () -> {
+            Doctor cardio = new Doctor(
+                    "DOC-AI", "Dr. Heart", "heart@example.com", "9876543210",
+                    "Mumbai", Specialization.CARDIOLOGY, "LIC-AI", 12);
+            Doctor general = new Doctor(
+                    "DOC-GENERAL", "Dr. General", "general@example.com", "9876543211",
+                    "Mumbai", Specialization.GENERAL, "LIC-G", 8);
+
+            List<Doctor> recommendations = AIHelper.recommendDoctors(
+                    "chest pain and heartbeat irregularity",
+                    List.of(general, cardio));
+
+            LocalDate date = LocalDate.now().plusDays(7);
+            LocalDateTime occupied = date.atTime(9, 0);
+            Appointment appointment = new Appointment(
+                    "APT-AI", "DOC-AI", "PAT-AI", occupied, "Cardiology consultation");
+            List<LocalDateTime> slots = AIHelper.suggestAppointmentSlots(
+                    "DOC-AI", date, List.of(appointment), 3);
+
+            return recommendations.size() == 1
+                    && recommendations.get(0).getId().equals("DOC-AI")
+                    && slots.size() == 3
+                    && !slots.contains(occupied);
+        });
+
+        test("AtomicInteger ID-generation counter", () -> {
+            IdGenerator.resetCounters();
+            IdGenerator.generateDoctorId();
+            IdGenerator.generatePatientId();
+            IdGenerator.generateAppointmentId();
+            boolean counted = IdGenerator.getIdGenerationRequestCount() == 3;
+            IdGenerator.resetCounters();
+            return counted;
+        });
     }
 
     private static void testDateUtil() {

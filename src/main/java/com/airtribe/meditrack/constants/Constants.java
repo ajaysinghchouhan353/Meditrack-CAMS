@@ -40,6 +40,7 @@ public final class Constants {
     // Billing constants
     public static final double CONSULTATION_FEE = 500.0;
     public static final double PREMIUM_CONSULTATION_FEE = 750.0;
+    public static final double TAX_RATE = 0.18;
 
     // File paths for data persistence
     public static final String DOCTORS_FILE = "doctors.csv";

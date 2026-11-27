@@ -1,55 +1,132 @@
 package com.airtribe.meditrack.util;
 
+import com.airtribe.meditrack.constants.AppointmentStatus;
+import com.airtribe.meditrack.constants.Specialization;
+import com.airtribe.meditrack.entity.Appointment;
+import com.airtribe.meditrack.entity.Doctor;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Locale;
+
 /**
- * Optional AI Helper utility class for advanced features.
- * Can be extended with AI-powered recommendations, predictions, etc.
+ * Rule-based doctor recommendations and appointment-slot suggestions.
  */
-public class AIHelper {
+public final class AIHelper {
     private AIHelper() {
-        // Private constructor to prevent instantiation
     }
 
-    /**
-     * Suggest alternative doctors based on specialty and availability.
-     * (Placeholder for future AI implementation)
-     * @param specialty the required specialty
-     * @return suggestion message
-     */
+    public static Specialization recommendSpecialization(String symptoms) {
+        if (symptoms == null || symptoms.trim().isEmpty()) {
+            return Specialization.GENERAL;
+        }
+        String text = symptoms.toLowerCase(Locale.ROOT);
+        if (matches(text, "chest", "heart", "blood pressure", "palpitation")) {
+            return Specialization.CARDIOLOGY;
+        }
+        if (matches(text, "headache", "seizure", "brain", "dizziness", "nerve")) {
+            return Specialization.NEUROLOGY;
+        }
+        if (matches(text, "bone", "fracture", "joint", "knee", "back pain")) {
+            return Specialization.ORTHOPEDICS;
+        }
+        if (matches(text, "skin", "rash", "itch", "hair", "acne")) {
+            return Specialization.DERMATOLOGY;
+        }
+        if (matches(text, "child", "infant", "fever", "vaccin")) {
+            return Specialization.PEDIATRICS;
+        }
+        if (matches(text, "anxiety", "depression", "stress", "mental")) {
+            return Specialization.PSYCHIATRY;
+        }
+        if (matches(text, "operation", "injury", "wound", "surgery")) {
+            return Specialization.SURGERY;
+        }
+        return Specialization.GENERAL;
+    }
+
+    public static List<Doctor> recommendDoctors(String symptoms, List<Doctor> doctors) {
+        Specialization recommended = recommendSpecialization(symptoms);
+        return doctors.stream()
+                .filter(Doctor::isAvailable)
+                .filter(doctor -> doctor.getSpecialty() == recommended)
+                .sorted(Comparator
+                        .comparingInt(Doctor::getYearsOfExperience)
+                        .reversed()
+                        .thenComparing(Doctor::getName))
+                .toList();
+    }
+
+    public static List<LocalDateTime> suggestAppointmentSlots(
+            String doctorId,
+            LocalDate date,
+            List<Appointment> appointments,
+            int numberOfSlots) {
+        if (doctorId == null || doctorId.isBlank()) {
+            throw new IllegalArgumentException("Doctor ID cannot be blank");
+        }
+        if (date == null) {
+            throw new IllegalArgumentException("Date cannot be null");
+        }
+        if (numberOfSlots < 1) {
+            return List.of();
+        }
+
+        List<LocalDateTime> suggestions = new ArrayList<>();
+        for (int hour = 9; hour <= 16 && suggestions.size() < numberOfSlots; hour++) {
+            for (int minute : new int[]{0, 30}) {
+                LocalDateTime candidate = date.atTime(hour, minute);
+                if (candidate.isBefore(LocalDateTime.now())) {
+                    continue;
+                }
+                if (isOccupied(candidate, doctorId, appointments)) {
+                    continue;
+                }
+                suggestions.add(candidate);
+                if (suggestions.size() == numberOfSlots) {
+                    break;
+                }
+            }
+        }
+        return List.copyOf(suggestions);
+    }
+
     public static String suggestDoctors(String specialty) {
-        // Placeholder implementation
-        return "Suggested doctors for " + specialty + " specialty based on ratings and availability";
+        return "Rule-based recommendation: review available " + specialty
+                + " doctors by experience and availability.";
     }
 
-    /**
-     * Predict optimal appointment slots based on historical data.
-     * (Placeholder for future AI implementation)
-     * @param doctorId the doctor ID
-     * @return suggestion message
-     */
     public static String predictOptimalSlots(String doctorId) {
-        // Placeholder implementation
-        return "Optimal appointment slots for doctor " + doctorId + " predicted based on historical data";
+        return "Rule-based slot suggestion: check 09:00-17:00 on future dates "
+                + "and exclude times already booked for doctor " + doctorId + ".";
     }
 
-    /**
-     * Analyze patient health patterns.
-     * (Placeholder for future AI implementation)
-     * @param patientId the patient ID
-     * @return analysis message
-     */
-    public static String analyzeHealthPatterns(String patientId) {
-        // Placeholder implementation
-        return "Health pattern analysis for patient " + patientId;
+    private static boolean isOccupied(LocalDateTime candidate, String doctorId,
+                                      List<Appointment> appointments) {
+        LocalDateTime candidateEnd = candidate.plusMinutes(30);
+        for (Appointment appointment : appointments) {
+            if (!doctorId.equals(appointment.getDoctorId())
+                    || appointment.getStatus() == AppointmentStatus.CANCELLED) {
+                continue;
+            }
+            LocalDateTime start = appointment.getAppointmentDateTime();
+            LocalDateTime end = start.plusMinutes(30);
+            if (candidate.isBefore(end) && candidateEnd.isAfter(start)) {
+                return true;
+            }
+        }
+        return false;
     }
 
-    /**
-     * Get bill payment prediction.
-     * (Placeholder for future AI implementation)
-     * @param billAmount the bill amount
-     * @return prediction message
-     */
-    public static String predictPaymentBehavior(double billAmount) {
-        // Placeholder implementation
-        return "Payment behavior prediction for bill amount: ₹" + billAmount;
+    private static boolean matches(String text, String... keywords) {
+        for (String keyword : keywords) {
+            if (text.contains(keyword)) {
+                return true;
+            }
+        }
+        return false;
     }
 }

@@ -1,5 +1,17 @@
 # Setup Instructions - MediTrack
 
+## Required Verification Screenshots
+
+Create a `docs/screenshots/` folder and capture the following host-specific evidence:
+
+1. `java-version.png` — output of `java -version`.
+2. `javac-version.png` — output of `javac -version`.
+3. `maven-version.png` — output of `mvn -version`.
+4. `meditrack-build.png` — output of `mvn clean install`.
+5. `meditrack-demo.png` — output of the Quick Demo or interactive menu.
+
+The screenshots should show the command prompt, command, and relevant version/build result. Replace the filenames above with your operating-system-specific captures; do not add real patient or credential data.
+
 ## System Requirements
 
 ### Minimum Requirements

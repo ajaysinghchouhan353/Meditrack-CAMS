@@ -3,12 +3,14 @@ package com.airtribe.meditrack.util;
 import com.airtribe.meditrack.interfaces.Searchable;
 
 import java.util.Objects;
+import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicLong;
 
 /**
  * Utility class for generating unique IDs.
  */
 public class IdGenerator {
+    private static final AtomicInteger ID_GENERATION_REQUEST_COUNT = new AtomicInteger();
     private static final AtomicLong DOCTOR_ID_COUNTER = new AtomicLong(1000);
     private static final AtomicLong PATIENT_ID_COUNTER = new AtomicLong(2000);
     private static final AtomicLong APPOINTMENT_ID_COUNTER = new AtomicLong(3000);
@@ -23,6 +25,7 @@ public class IdGenerator {
      * @return unique doctor ID
      */
     public static String generateDoctorId() {
+        ID_GENERATION_REQUEST_COUNT.incrementAndGet();
         return "DOC" + DOCTOR_ID_COUNTER.getAndIncrement();
     }
 
@@ -31,6 +34,7 @@ public class IdGenerator {
      * @return unique patient ID
      */
     public static String generatePatientId() {
+        ID_GENERATION_REQUEST_COUNT.incrementAndGet();
         return "PAT" + PATIENT_ID_COUNTER.getAndIncrement();
     }
 
@@ -39,6 +43,7 @@ public class IdGenerator {
      * @return unique appointment ID
      */
     public static String generateAppointmentId() {
+        ID_GENERATION_REQUEST_COUNT.incrementAndGet();
         return "APT" + APPOINTMENT_ID_COUNTER.getAndIncrement();
     }
 
@@ -47,7 +52,12 @@ public class IdGenerator {
      * @return unique bill ID
      */
     public static String generateBillId() {
+        ID_GENERATION_REQUEST_COUNT.incrementAndGet();
         return "BILL" + BILL_ID_COUNTER.getAndIncrement();
+    }
+
+    public static int getIdGenerationRequestCount() {
+        return ID_GENERATION_REQUEST_COUNT.get();
     }
 
     public static void synchronizeCounters(Iterable<? extends Searchable> doctors,
@@ -90,6 +100,7 @@ public class IdGenerator {
      * Reset ID counters (useful for testing).
      */
     public static void resetCounters() {
+        ID_GENERATION_REQUEST_COUNT.set(0);
         DOCTOR_ID_COUNTER.set(1000);
         PATIENT_ID_COUNTER.set(2000);
         APPOINTMENT_ID_COUNTER.set(3000);

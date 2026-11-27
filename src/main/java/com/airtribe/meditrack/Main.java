@@ -13,6 +13,8 @@ import com.airtribe.meditrack.service.DoctorService;
 import com.airtribe.meditrack.service.NotificationService;
 import com.airtribe.meditrack.service.PatientService;
 import com.airtribe.meditrack.util.DataStore;
+import com.airtribe.meditrack.util.AIHelper;
+import com.airtribe.meditrack.util.DateUtil;
 import com.airtribe.meditrack.util.IdGenerator;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -182,6 +184,9 @@ public class Main {
                     case "5":
                         runDemo();
                         break;
+                    case "6":
+                        handleAIRecommendations();
+                        break;
                     case "0":
                         running = false;
                         break;
@@ -213,6 +218,7 @@ public class Main {
         System.out.println("3. Appointment Management");
         System.out.println("4. Billing Management");
         System.out.println("5. Run Full Demo");
+        System.out.println("6. AI Doctor and Slot Recommendations");
         System.out.println("0. Exit");
         System.out.print("Select option: ");
     }
@@ -521,6 +527,36 @@ public class Main {
                 break;
             default:
                 logger.warn("Invalid billing menu option: " + choice);
+        }
+    }
+
+    private static void handleAIRecommendations() {
+        System.out.print("Describe symptoms: ");
+        String symptoms = scanner.nextLine();
+        var recommendedSpecialization = AIHelper.recommendSpecialization(symptoms);
+        List<Doctor> recommendedDoctors = AIHelper.recommendDoctors(
+                symptoms, doctorService.getAllDoctors());
+
+        logger.info("Recommended specialization: {}", recommendedSpecialization);
+        if (recommendedDoctors.isEmpty()) {
+            logger.warn("No available doctors match the recommended specialization.");
+        } else {
+            recommendedDoctors.forEach(doctor ->
+                    logger.info("Recommended doctor: {} ({} years)",
+                            doctor.getName(), doctor.getYearsOfExperience()));
+        }
+
+        System.out.print("Doctor ID for slot suggestions: ");
+        String doctorId = scanner.nextLine().trim();
+        System.out.print("Date (YYYY-MM-DD): ");
+        LocalDate date = LocalDate.parse(scanner.nextLine().trim());
+        List<LocalDateTime> slots = AIHelper.suggestAppointmentSlots(
+                doctorId, date, appointmentService.getAllAppointments(), 5);
+        if (slots.isEmpty()) {
+            logger.warn("No available slots found for {} on {}", doctorId, date);
+        } else {
+            slots.forEach(slot ->
+                    logger.info("Available slot: {}", DateUtil.formatDateTime(slot)));
         }
     }
 

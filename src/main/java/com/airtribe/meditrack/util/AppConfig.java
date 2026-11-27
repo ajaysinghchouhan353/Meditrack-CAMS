@@ -1,5 +1,7 @@
 package com.airtribe.meditrack.util;
 
+import com.airtribe.meditrack.constants.Constants;
+
 /**
  * Singleton pattern implementation for application configuration.
  * Demonstrates lazy initialization and thread-safe singleton.
@@ -22,7 +24,7 @@ public class AppConfig {
         // Initialize default values
         this.consultationFee = 500.0;
         this.labCharges = 200.0;
-        this.taxRate = 0.18;  // 18% GST
+        this.taxRate = Constants.TAX_RATE;
         this.maxPatientsPerDay = 30;
         this.appointmentDurationMinutes = 30;
     }

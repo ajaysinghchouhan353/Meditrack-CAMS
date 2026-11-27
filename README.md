@@ -52,6 +52,7 @@ MediTrack is an **educational console application** built with Java 17 that demo
 | 📅 **Appointment System** | Book, cancel, complete with status tracking |
 | 💳 **Billing System** | Multiple strategies, tax calculation, payment tracking |
 | 🔍 **Advanced Search** | Search doctors by specialty, patients by ID/name, appointments by status |
+| 🧠 **Rule-Based AI** | Symptom-to-specialization recommendations and conflict-free appointment-slot suggestions |
 | 💾 **Data Persistence** | CSV export/import + Java serialization |
 | 🔔 **Notifications** | Observer pattern for appointment events |
 
