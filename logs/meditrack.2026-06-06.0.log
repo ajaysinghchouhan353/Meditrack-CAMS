@@ -1,0 +1,199 @@
+2026-06-06 13:09:41.916 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Test, email=test@hospital.com, specialty=General
+2026-06-06 13:09:41.927 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. Test
+2026-06-06 13:09:41.932 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Retrieve, email=retrieve@hospital.com, specialty=Cardiology
+2026-06-06 13:09:41.932 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1001, name=Dr. Retrieve
+2026-06-06 13:09:41.934 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cardio, email=cardio@hospital.com, specialty=Cardiology
+2026-06-06 13:09:41.934 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1002, name=Dr. Cardio
+2026-06-06 13:09:41.938 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Test Patient, email=patient@email.com, gender=Male, bloodGroup=O+
+2026-06-06 13:09:41.939 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=Test Patient
+2026-06-06 13:09:41.941 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Retrieve Patient, email=retrieve@email.com, gender=Female, bloodGroup=B+
+2026-06-06 13:09:41.941 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2001, name=Retrieve Patient
+2026-06-06 13:09:41.942 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Blood Type Test, email=blood@email.com, gender=Male, bloodGroup=A+
+2026-06-06 13:09:41.943 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2002, name=Blood Type Test
+2026-06-06 13:09:41.945 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Appointment, email=apt@hospital.com, specialty=General
+2026-06-06 13:09:41.945 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1003, name=Dr. Appointment
+2026-06-06 13:09:41.945 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Apt Patient, email=aptpatient@email.com, gender=Male, bloodGroup=O+
+2026-06-06 13:09:41.945 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2003, name=Apt Patient
+2026-06-06 13:09:41.945 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-06-08T10:00
+2026-06-06 13:09:41.945 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1003, patient=PAT2003
+2026-06-06 13:09:41.945 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. AptRetrieve, email=aptret@hospital.com, specialty=General
+2026-06-06 13:09:41.945 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1004, name=Dr. AptRetrieve
+2026-06-06 13:09:41.945 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=AptRetrieve Patient, email=aptretrieve@email.com, gender=Female, bloodGroup=AB+
+2026-06-06 13:09:41.945 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2004, name=AptRetrieve Patient
+2026-06-06 13:09:41.945 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1004, patientId=PAT2004, dateTime=2026-06-09T14:30
+2026-06-06 13:09:41.945 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3001, doctor=DOC1004, patient=PAT2004
+2026-06-06 13:09:41.954 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cancel, email=cancel@hospital.com, specialty=General
+2026-06-06 13:09:41.954 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1005, name=Dr. Cancel
+2026-06-06 13:09:41.954 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Cancel Patient, email=cancel@email.com, gender=Male, bloodGroup=A-
+2026-06-06 13:09:41.954 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2005, name=Cancel Patient
+2026-06-06 13:09:41.954 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1005, patientId=PAT2005, dateTime=2026-06-10T11:00
+2026-06-06 13:09:41.954 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3002, doctor=DOC1005, patient=PAT2005
+2026-06-06 13:09:41.954 [main] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3002
+2026-06-06 13:09:41.954 [main] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3002
+2026-06-06 13:12:50.857 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Test, email=test@hospital.com, specialty=General
+2026-06-06 13:12:50.864 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. Test
+2026-06-06 13:12:50.867 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Retrieve, email=retrieve@hospital.com, specialty=Cardiology
+2026-06-06 13:12:50.867 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1001, name=Dr. Retrieve
+2026-06-06 13:12:50.867 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cardio, email=cardio@hospital.com, specialty=Cardiology
+2026-06-06 13:12:50.867 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1002, name=Dr. Cardio
+2026-06-06 13:12:50.874 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Test Patient, email=patient@email.com, gender=Male, bloodGroup=O+
+2026-06-06 13:12:50.878 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=Test Patient
+2026-06-06 13:12:50.878 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Retrieve Patient, email=retrieve@email.com, gender=Female, bloodGroup=B+
+2026-06-06 13:12:50.878 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2001, name=Retrieve Patient
+2026-06-06 13:12:50.882 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Blood Type Test, email=blood@email.com, gender=Male, bloodGroup=A+
+2026-06-06 13:12:50.883 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2002, name=Blood Type Test
+2026-06-06 13:12:50.883 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Appointment, email=apt@hospital.com, specialty=General
+2026-06-06 13:12:50.886 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1003, name=Dr. Appointment
+2026-06-06 13:12:50.886 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Apt Patient, email=aptpatient@email.com, gender=Male, bloodGroup=O+
+2026-06-06 13:12:50.886 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2003, name=Apt Patient
+2026-06-06 13:12:50.886 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1003, patientId=PAT2003, dateTime=2026-06-08T10:00
+2026-06-06 13:12:50.888 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1003, patient=PAT2003
+2026-06-06 13:12:50.890 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. AptRetrieve, email=aptret@hospital.com, specialty=General
+2026-06-06 13:12:50.890 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1004, name=Dr. AptRetrieve
+2026-06-06 13:12:50.892 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=AptRetrieve Patient, email=aptretrieve@email.com, gender=Female, bloodGroup=AB+
+2026-06-06 13:12:50.892 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2004, name=AptRetrieve Patient
+2026-06-06 13:12:50.892 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1004, patientId=PAT2004, dateTime=2026-06-09T14:30
+2026-06-06 13:12:50.892 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3001, doctor=DOC1004, patient=PAT2004
+2026-06-06 13:12:50.894 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Cancel, email=cancel@hospital.com, specialty=General
+2026-06-06 13:12:50.894 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1005, name=Dr. Cancel
+2026-06-06 13:12:50.894 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Cancel Patient, email=cancel@email.com, gender=Male, bloodGroup=A-
+2026-06-06 13:12:50.894 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2005, name=Cancel Patient
+2026-06-06 13:12:50.896 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1005, patientId=PAT2005, dateTime=2026-06-10T11:00
+2026-06-06 13:12:50.896 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3002, doctor=DOC1005, patient=PAT2005
+2026-06-06 13:12:50.896 [main] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3002
+2026-06-06 13:12:50.896 [main] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3002
+2026-06-06 13:12:50.898 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Complete, email=complete@hospital.com, specialty=General
+2026-06-06 13:12:50.898 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1006, name=Dr. Complete
+2026-06-06 13:12:50.898 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Complete Patient, email=completepatient@email.com, gender=Male, bloodGroup=O+
+2026-06-06 13:12:50.899 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2006, name=Complete Patient
+2026-06-06 13:12:50.899 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1006, patientId=PAT2006, dateTime=2026-06-07T09:00
+2026-06-06 13:12:50.899 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3003, doctor=DOC1006, patient=PAT2006
+2026-06-06 13:12:50.899 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3003
+2026-06-06 13:12:50.899 [main] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3003
+2026-06-06 13:12:50.901 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Notes, email=notes@hospital.com, specialty=General
+2026-06-06 13:12:50.901 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1007, name=Dr. Notes
+2026-06-06 13:12:50.901 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Notes Patient, email=notespatient@email.com, gender=Female, bloodGroup=A+
+2026-06-06 13:12:50.901 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2007, name=Notes Patient
+2026-06-06 13:12:50.901 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1007, patientId=PAT2007, dateTime=2026-06-08T15:00
+2026-06-06 13:12:50.901 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3004, doctor=DOC1007, patient=PAT2007
+2026-06-06 13:12:50.903 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Status, email=status@hospital.com, specialty=General
+2026-06-06 13:12:50.903 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1008, name=Dr. Status
+2026-06-06 13:12:50.903 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Status Patient, email=statuspatient@email.com, gender=Male, bloodGroup=B+
+2026-06-06 13:12:50.903 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2008, name=Status Patient
+2026-06-06 13:12:50.903 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-06-09T10:00
+2026-06-06 13:12:50.903 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3005, doctor=DOC1008, patient=PAT2008
+2026-06-06 13:12:50.903 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1008, patientId=PAT2008, dateTime=2026-06-10T11:00
+2026-06-06 13:12:50.905 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3006, doctor=DOC1008, patient=PAT2008
+2026-06-06 13:12:50.905 [main] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3006
+2026-06-06 13:12:50.905 [main] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3006
+2026-06-06 13:12:50.905 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3005
+2026-06-06 13:12:50.907 [main] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3005
+2026-06-06 13:18:25.732 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. John Smith, email=john.smith@meditrack.com, specialty=Cardiology
+2026-06-06 13:18:25.734 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. John Smith
+2026-06-06 13:18:25.734 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Sarah Johnson, email=sarah.j@meditrack.com, specialty=Pediatrics
+2026-06-06 13:18:25.734 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1001, name=Dr. Sarah Johnson
+2026-06-06 13:18:25.734 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Michael Lee, email=michael.lee@meditrack.com, specialty=Neurology
+2026-06-06 13:18:25.734 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1002, name=Dr. Michael Lee
+2026-06-06 13:18:25.734 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Priya Patel, email=priya.patel@meditrack.com, specialty=Dermatology
+2026-06-06 13:18:25.734 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1003, name=Dr. Priya Patel
+2026-06-06 13:18:25.743 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Alice Williams, email=alice.w@email.com, gender=Female, bloodGroup=O+
+2026-06-06 13:18:25.743 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=Alice Williams
+2026-06-06 13:18:25.743 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Bob Anderson, email=bob.a@email.com, gender=Male, bloodGroup=A+
+2026-06-06 13:18:25.743 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2001, name=Bob Anderson
+2026-06-06 13:18:25.743 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Charlie Davis, email=charlie.d@email.com, gender=Male, bloodGroup=B+
+2026-06-06 13:18:25.743 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2002, name=Charlie Davis
+2026-06-06 13:18:25.743 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Diana Martinez, email=diana.m@email.com, gender=Female, bloodGroup=AB+
+2026-06-06 13:18:25.743 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2003, name=Diana Martinez
+2026-06-06 13:18:25.750 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1000, patientId=PAT2000, dateTime=2026-06-07T10:00:25.750001
+2026-06-06 13:18:25.750 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1000, patient=PAT2000
+2026-06-06 13:18:25.750 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1001, patientId=PAT2001, dateTime=2026-06-13T14:30:25.750900500
+2026-06-06 13:18:25.750 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3001, doctor=DOC1001, patient=PAT2001
+2026-06-06 13:18:25.750 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1000, patientId=PAT2001, dateTime=2026-06-06T15:18:25.750900500
+2026-06-06 13:18:25.750 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3002, doctor=DOC1000, patient=PAT2001
+2026-06-06 13:18:25.750 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3001
+2026-06-06 13:18:25.750 [main] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3001
+2026-06-06 13:18:25.750 [main] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3002
+2026-06-06 13:18:25.750 [main] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3002
+2026-06-06 13:18:25.759 [main] DEBUG c.a.meditrack.service.BillService - Creating bill: appointmentId=APT3001, fee=500.0, strategy=STANDARD
+2026-06-06 13:18:25.767 [main] INFO  c.a.meditrack.service.BillService - Bill created successfully: id=BILL4000, amount=590.00, strategy=STANDARD
+2026-06-06 13:18:25.767 [main] DEBUG c.a.meditrack.service.BillService - Creating bill: appointmentId=APT3001, fee=500.0, strategy=PREMIUM
+2026-06-06 13:18:25.767 [main] INFO  c.a.meditrack.service.BillService - Bill created successfully: id=BILL4001, amount=649.00, strategy=PREMIUM
+2026-06-06 13:18:25.767 [main] DEBUG c.a.meditrack.service.BillService - Marking bill as paid: id=BILL4000
+2026-06-06 13:18:25.767 [main] INFO  c.a.meditrack.service.BillService - Bill marked as paid: id=BILL4000, amount=1003.00
+2026-06-06 13:18:25.767 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1000, patientId=PAT2000, dateTime=2026-06-09T11:00:25.767574
+2026-06-06 13:18:25.767 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3003, doctor=DOC1000, patient=PAT2000
+2026-06-06 13:18:26.278 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3003
+2026-06-06 13:18:26.278 [main] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3003
+2026-06-06 13:18:26.294 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=, email=invalid, specialty=spec
+2026-06-06 13:18:26.294 [main] WARN  c.airtribe.meditrack.util.Validator - Validation failed: Doctor name cannot be empty
+2026-06-06 13:18:26.294 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=INVALID-ID-12345
+2026-06-06 13:18:26.294 [main] ERROR c.a.m.service.AppointmentService - Appointment not found for completion: id=INVALID-ID-12345
+2026-06-06 13:18:26.301 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=null, email=email, gender=gender, bloodGroup=blood
+2026-06-06 13:18:26.301 [main] WARN  c.airtribe.meditrack.util.Validator - Validation failed: Patient name cannot be empty
+2026-06-06 13:32:53.847 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Sarah Johnson, email=sarah.j@meditrack.com, specialty=Cardiology
+2026-06-06 13:32:53.855 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. Sarah Johnson
+2026-06-06 13:32:53.855 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=John Smith, email=john.s@email.com, gender=Male, bloodGroup=O+
+2026-06-06 13:32:53.855 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=John Smith
+2026-06-06 13:32:53.855 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1000, patientId=PAT2000, dateTime=2026-06-07T10:00:53.855861400
+2026-06-06 13:32:53.865 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1000, patient=PAT2000
+2026-06-06 13:32:53.868 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3000
+2026-06-06 13:32:53.870 [main] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3000
+2026-06-06 13:32:53.872 [main] DEBUG c.a.meditrack.service.BillService - Creating bill: appointmentId=APT3000, fee=750.0, strategy=STANDARD
+2026-06-06 13:32:53.875 [main] INFO  c.a.meditrack.service.BillService - Bill created successfully: id=BILL4000, amount=885.00, strategy=STANDARD
+2026-06-06 13:32:53.883 [main] DEBUG c.a.meditrack.service.BillService - Marking bill as paid: id=BILL4000
+2026-06-06 13:32:53.883 [main] INFO  c.a.meditrack.service.BillService - Bill marked as paid: id=BILL4000, amount=1416.00
+2026-06-06 13:41:55.563 [main] INFO  com.airtribe.meditrack.Main - ========================================
+2026-06-06 13:41:55.563 [main] INFO  com.airtribe.meditrack.Main - MEDITRACK - Clinic Management System
+2026-06-06 13:41:55.563 [main] INFO  com.airtribe.meditrack.Main - ========================================
+2026-06-06 13:42:22.959 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Aj, email=asd, specialty=CARDIOLOGY
+2026-06-06 13:42:22.959 [main] WARN  c.airtribe.meditrack.util.Validator - Validation failed: Invalid email format
+2026-06-06 13:42:22.967 [main] ERROR com.airtribe.meditrack.Main - Operation failed: Invalid email format
+com.airtribe.meditrack.exception.InvalidDataException: Invalid email format
+	at com.airtribe.meditrack.util.Validator.validateOrThrow(Validator.java:78)
+	at com.airtribe.meditrack.service.DoctorService.validateDoctorData(DoctorService.java:145)
+	at com.airtribe.meditrack.service.DoctorService.registerDoctor(DoctorService.java:41)
+	at com.airtribe.meditrack.Main.handleDoctors(Main.java:235)
+	at com.airtribe.meditrack.Main.runMenu(Main.java:165)
+	at com.airtribe.meditrack.Main.main(Main.java:54)
+2026-06-06 13:42:49.745 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. John Smith, email=john.smith@meditrack.com, specialty=Cardiology
+2026-06-06 13:42:49.752 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1000, name=Dr. John Smith
+2026-06-06 13:42:49.755 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Sarah Johnson, email=sarah.j@meditrack.com, specialty=Pediatrics
+2026-06-06 13:42:49.755 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1001, name=Dr. Sarah Johnson
+2026-06-06 13:42:49.755 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Michael Lee, email=michael.lee@meditrack.com, specialty=Neurology
+2026-06-06 13:42:49.755 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1002, name=Dr. Michael Lee
+2026-06-06 13:42:49.757 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=Dr. Priya Patel, email=priya.patel@meditrack.com, specialty=Dermatology
+2026-06-06 13:42:49.759 [main] INFO  c.a.meditrack.service.DoctorService - Doctor registered successfully: id=DOC1003, name=Dr. Priya Patel
+2026-06-06 13:42:49.766 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Alice Williams, email=alice.w@email.com, gender=Female, bloodGroup=O+
+2026-06-06 13:42:49.767 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2000, name=Alice Williams
+2026-06-06 13:42:49.767 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Bob Anderson, email=bob.a@email.com, gender=Male, bloodGroup=A+
+2026-06-06 13:42:49.767 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2001, name=Bob Anderson
+2026-06-06 13:42:49.767 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Charlie Davis, email=charlie.d@email.com, gender=Male, bloodGroup=B+
+2026-06-06 13:42:49.767 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2002, name=Charlie Davis
+2026-06-06 13:42:49.771 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=Diana Martinez, email=diana.m@email.com, gender=Female, bloodGroup=AB+
+2026-06-06 13:42:49.771 [main] INFO  c.a.meditrack.service.PatientService - Patient registered successfully: id=PAT2003, name=Diana Martinez
+2026-06-06 13:42:49.771 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1000, patientId=PAT2000, dateTime=2026-06-07T10:00:49.771243500
+2026-06-06 13:42:49.780 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3000, doctor=DOC1000, patient=PAT2000
+2026-06-06 13:42:49.780 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1001, patientId=PAT2001, dateTime=2026-06-13T14:30:49.780376200
+2026-06-06 13:42:49.780 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3001, doctor=DOC1001, patient=PAT2001
+2026-06-06 13:42:49.780 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1000, patientId=PAT2001, dateTime=2026-06-06T15:42:49.780376200
+2026-06-06 13:42:49.784 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3002, doctor=DOC1000, patient=PAT2001
+2026-06-06 13:42:49.784 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3001
+2026-06-06 13:42:49.784 [main] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3001
+2026-06-06 13:42:49.784 [main] DEBUG c.a.m.service.AppointmentService - Attempting to cancel appointment: id=APT3002
+2026-06-06 13:42:49.784 [main] INFO  c.a.m.service.AppointmentService - Appointment cancelled successfully: id=APT3002
+2026-06-06 13:42:49.795 [main] DEBUG c.a.meditrack.service.BillService - Creating bill: appointmentId=APT3001, fee=500.0, strategy=STANDARD
+2026-06-06 13:42:49.802 [main] INFO  c.a.meditrack.service.BillService - Bill created successfully: id=BILL4000, amount=590.00, strategy=STANDARD
+2026-06-06 13:42:49.804 [main] DEBUG c.a.meditrack.service.BillService - Creating bill: appointmentId=APT3001, fee=500.0, strategy=PREMIUM
+2026-06-06 13:42:49.806 [main] INFO  c.a.meditrack.service.BillService - Bill created successfully: id=BILL4001, amount=649.00, strategy=PREMIUM
+2026-06-06 13:42:49.810 [main] DEBUG c.a.meditrack.service.BillService - Marking bill as paid: id=BILL4000
+2026-06-06 13:42:49.812 [main] INFO  c.a.meditrack.service.BillService - Bill marked as paid: id=BILL4000, amount=1003.00
+2026-06-06 13:42:49.816 [main] DEBUG c.a.m.service.AppointmentService - Booking appointment: doctorId=DOC1000, patientId=PAT2000, dateTime=2026-06-09T11:00:49.816625400
+2026-06-06 13:42:49.819 [main] INFO  c.a.m.service.AppointmentService - Appointment booked successfully: id=APT3003, doctor=DOC1000, patient=PAT2000
+2026-06-06 13:42:50.329 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=APT3003
+2026-06-06 13:42:50.341 [main] INFO  c.a.m.service.AppointmentService - Appointment marked as completed: id=APT3003
+2026-06-06 13:42:50.384 [main] DEBUG c.a.meditrack.service.DoctorService - Registering doctor: name=, email=invalid, specialty=spec
+2026-06-06 13:42:50.386 [main] WARN  c.airtribe.meditrack.util.Validator - Validation failed: Doctor name cannot be empty
+2026-06-06 13:42:50.386 [main] DEBUG c.a.m.service.AppointmentService - Attempting to mark appointment as completed: id=INVALID-ID-12345
+2026-06-06 13:42:50.386 [main] ERROR c.a.m.service.AppointmentService - Appointment not found for completion: id=INVALID-ID-12345
+2026-06-06 13:42:50.386 [main] DEBUG c.a.meditrack.service.PatientService - Registering patient: name=null, email=email, gender=gender, bloodGroup=blood
+2026-06-06 13:42:50.386 [main] WARN  c.airtribe.meditrack.util.Validator - Validation failed: Patient name cannot be empty

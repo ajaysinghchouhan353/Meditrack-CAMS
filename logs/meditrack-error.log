@@ -1,0 +1,3 @@
+2026-11-27 23:51:29.476 [com.airtribe.meditrack.demo.DemoRunner.main()] ERROR c.a.m.service.AppointmentService - Appointment not found for completion: id=INVALID-ID-12345
+2026-11-27 23:52:03.994 [com.airtribe.meditrack.demo.DemoRunner.main()] ERROR c.a.m.service.AppointmentService - Appointment not found for completion: id=INVALID-ID-12345
+2026-11-27 23:54:17.228 [com.airtribe.meditrack.demo.DemoRunner.main()] ERROR c.a.m.service.AppointmentService - Appointment not found for completion: id=INVALID-ID-12345

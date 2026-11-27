@@ -1,0 +1,10 @@
+2026-06-06 13:18:26.294 [main] ERROR c.a.m.service.AppointmentService - Appointment not found for completion: id=INVALID-ID-12345
+2026-06-06 13:42:22.967 [main] ERROR com.airtribe.meditrack.Main - Operation failed: Invalid email format
+com.airtribe.meditrack.exception.InvalidDataException: Invalid email format
+	at com.airtribe.meditrack.util.Validator.validateOrThrow(Validator.java:78)
+	at com.airtribe.meditrack.service.DoctorService.validateDoctorData(DoctorService.java:145)
+	at com.airtribe.meditrack.service.DoctorService.registerDoctor(DoctorService.java:41)
+	at com.airtribe.meditrack.Main.handleDoctors(Main.java:235)
+	at com.airtribe.meditrack.Main.runMenu(Main.java:165)
+	at com.airtribe.meditrack.Main.main(Main.java:54)
+2026-06-06 13:42:50.386 [main] ERROR c.a.m.service.AppointmentService - Appointment not found for completion: id=INVALID-ID-12345
